@@ -3,13 +3,11 @@
 
 ### AI Automation Engineer | SaaS Developer | Document Intelligence & RAG
 
-Founder of LeadOrbitHQ, building practical AI-powered software, intelligent automation workflows and business applications.
-
-My work focuses on AI integration, local-first document intelligence, API connectivity, database architecture and business process automation.
+Founder of LeadOrbitHQ, building intelligent automation systems, local-first AI applications and practical business software.
 
 📍 Rawalpindi, Pakistan  
 🌐 [LeadOrbitHQ](https://leadorbithq.com)  
-💼 Open to Remote Opportunities & Freelance Projects
+💼 Open to professional collaborations
 
 ---
 
@@ -28,9 +26,9 @@ AI-powered lead conversion infrastructure designed for real estate businesses.
 - Webhook authentication
 - Multilingual customer conversations
 
-**Stack:** n8n, JavaScript, Supabase, PostgreSQL, OpenAI, REST APIs.
+**Technology Stack:** n8n, JavaScript, Supabase, PostgreSQL, OpenAI, REST APIs.
 
-[Project Showcase](https://github.com/ch2103350-ops/LeadOrbitHQ) | [Website](https://leadorbithq.com)
+[Project Showcase](https://github.com/hamzaqadeer-dev/LeadOrbitHQ) | [Website](https://leadorbithq.com)
 
 ---
 
@@ -40,7 +38,7 @@ Local-first document intelligence and RAG application designed to analyze PDF do
 
 ![Version](https://img.shields.io/badge/version-v0.3.0-blue)
 ![Status](https://img.shields.io/badge/status-experimental-orange)
-![Tests](https://github.com/ch2103350-ops/DocuIntel-AI/actions/workflows/tests.yml/badge.svg)
+![Tests](https://github.com/hamzaqadeer-dev/DocuIntel-AI/actions/workflows/tests.yml/badge.svg)
 
 - Local PDF processing and document retrieval
 - Financial table extraction
@@ -55,9 +53,9 @@ Local-first document intelligence and RAG application designed to analyze PDF do
 
 Tested using sample documents and Apple's 2024 annual report.
 
-**Stack:** Python, Streamlit, PyMuPDF, FAISS, Sentence Transformers, Ollama.
+**Technology Stack:** Python, Streamlit, PyMuPDF, FAISS, Sentence Transformers, Ollama.
 
-[Source Code](https://github.com/ch2103350-ops/DocuIntel-AI) | [Download](https://github.com/ch2103350-ops/DocuIntel-AI/releases) | [Automated Tests](https://github.com/ch2103350-ops/DocuIntel-AI/actions)
+[Source Code](https://github.com/hamzaqadeer-dev/DocuIntel-AI) | [Download Software](https://github.com/hamzaqadeer-dev/DocuIntel-AI/releases) | [Automated Tests](https://github.com/hamzaqadeer-dev/DocuIntel-AI/actions)
 
 ---
 
@@ -102,16 +100,14 @@ Tested using sample documents and Apple's 2024 annual report.
 - Document Intelligence
 - Financial Data Extraction
 - Multi-Tenant SaaS Architecture
-- REST API and Webhook Integrations
+- REST APIs and Webhooks
 - Automated Software Testing
 - Local-First AI Applications
 - Business Process Automation
 
 ---
 
-## Connect With Me
-
-I am interested in remote engineering roles, freelance projects and professional collaborations.
+## 🤝 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/hamza-qadeer-90350a41b)
 
